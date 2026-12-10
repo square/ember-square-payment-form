@@ -22,7 +22,7 @@ jobs:
       # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
       - uses: actions/checkout@v2.8.0
 
-      - uses: actions/cache@v2
+      - uses: actions/cache@v6.1.0
         id: cache
         with:
           path: /usr/bin/google-chrome-stable
